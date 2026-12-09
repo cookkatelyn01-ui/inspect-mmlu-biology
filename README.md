@@ -1,6 +1,6 @@
 # Inspect Eval: MMLU College Biology MCQ
 
-This project evaluates the open-weight language model Llama 3.1 8B on the college biology subset of MMLU using [Inspect](https://inspect.aisi.org.uk/), UK AISI's framework for LLM evaluations. It loads the `cais/mmlu` dataset directly from Hugging Face, uses Inspect's built-in `multiple_choice()` solver and `choice()` scorer, and runs against `llama3.1:8b` served locally via Ollama.
+This project evaluates the open-weight language model Llama 3.1 8B on the first 50 questions of the college biology subset of MMLU using [Inspect](https://inspect.aisi.org.uk/), UK AISI's framework for LLM evaluations. It loads the `cais/mmlu` dataset directly from Hugging Face, uses Inspect's built-in `multiple_choice()` solver and `choice()` scorer, and runs against `llama3.1:8b` served locally via Ollama.
 
 No API keys or paid inference were required.
 
