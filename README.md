@@ -6,7 +6,7 @@ No API keys or paid inference were required.
 
 ## Results
 
-On a 50-question run, the model scored **76.0% accuracy** (stderr ±6.1%).
+On a 50-question run, the model scored **76.0% accuracy** (stderr ±6.1%) on inspect-ai 0.3.261.
 
 ## Reproducing
 
